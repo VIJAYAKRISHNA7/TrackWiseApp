@@ -1,0 +1,5 @@
+---
+description: Frontend-specific rules
+globs: frontend/src/**
+---
+Follow docs/DESIGN.md. Use React and TypeScript patterns already present. Keep UI components separate from API/business logic. Reuse shared components and design tokens. Include loading, empty, error, and success states. Ensure responsive behavior and accessible labels/focus states. Do not use hardcoded user data or fake analytics in production screens.

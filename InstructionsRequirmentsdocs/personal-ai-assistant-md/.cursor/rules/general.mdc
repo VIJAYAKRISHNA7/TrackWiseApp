@@ -1,0 +1,5 @@
+---
+description: General project rules for the Personal AI Assistant repository
+alwaysApply: true
+---
+Read README.md and relevant docs before coding. Follow docs/RULES.md. Implement only the requested task. Do not invent requirements or change architecture silently. Inspect existing code first. Plan large changes and wait for approval. Never claim tests passed unless actually run. Update docs/TASKS.md and docs/MEMORY.md after completed work.

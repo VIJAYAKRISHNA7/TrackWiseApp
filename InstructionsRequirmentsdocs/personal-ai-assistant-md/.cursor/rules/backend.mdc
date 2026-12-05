@@ -1,0 +1,5 @@
+---
+description: Backend-specific rules
+globs: backend/app/**
+---
+Follow docs/ARCHITECTURE.md and docs/SECURITY.md. Use FastAPI, Pydantic, SQLAlchemy, and the existing service/repository patterns. Enforce authentication and owner-scoped authorization server-side. Validate all inputs. LLMs must never access the database directly. AI tools call backend services through typed contracts. Use migrations for schema changes and transactions for related writes.

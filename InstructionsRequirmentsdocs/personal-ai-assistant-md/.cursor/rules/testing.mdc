@@ -1,0 +1,5 @@
+---
+description: Testing-specific rules
+globs: **/*test*,tests/**
+---
+Follow docs/TEST_PLAN.md. Add tests for new behavior and regressions. Cover authorization, validation, error paths, and AI tool boundaries where relevant. Run the configured tests and report exact commands/results. Never claim unrun tests passed.
