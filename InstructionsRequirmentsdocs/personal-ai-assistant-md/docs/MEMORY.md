@@ -8,9 +8,9 @@ Personal AI Assistant: an assistant-first application for tasks, habits, goals, 
 
 ## Current stage
 
-**Stage:** Documentation and product planning  
-**Implementation status:** Not started in this project package  
-**Current task:** TASK-0001 — Confirm target user, primary problem, and MVP
+**Stage:** Responsive UI screen implementation
+**Implementation status:** Centralized responsive shell and reference-matched module screen previews implemented; persistence/auth not configured
+**Current task:** TASK-0301 — Connect dashboard and module views to owner-scoped API data
 
 ## Approved direction
 
@@ -37,6 +37,13 @@ Confirm compatibility, hardware, hosting, and cost before treating this stack as
 ## Completed
 
 - [x] Initial product documentation package created.
+- [x] Centralized frontend route, navigation, endpoint, and API action registries scaffolded.
+- [x] Centralized backend route registration, endpoint, schema, constants, and SQLAlchemy model registries scaffolded.
+- [x] Desktop grouped sidebar and mobile bottom navigation/More sheet scaffolded.
+- [x] UI screen inventory and module API/data map documented in `docs/UI_ARCHITECTURE_PLAN.md`.
+- [x] Reference-themed previews implemented for Dashboard, Assistant, My Day, Todos, Habits, Calendar & Planner, Goals, Milestones, Progress Tracking, AI Planning, AI Insights, Analytics, Notifications, Profile, and Settings.
+- [x] Screen modules and styles formatted; screens split into focused modules with shared primitives.
+- [x] Local frontend/backend setup notes, environment examples, CORS development configuration, and generated-file ignores added.
 - [ ] User and competitor research.
 - [ ] Technical feasibility and cost review.
 - [ ] Architecture and design approval.
@@ -44,7 +51,7 @@ Confirm compatibility, hardware, hosting, and cost before treating this stack as
 
 ## In progress
 
-- None.
+- UI previews include clearly labeled illustrative records in a few screens; API persistence and authentication remain unconfigured.
 
 ## Known unknowns
 
@@ -58,10 +65,10 @@ Confirm compatibility, hardware, hosting, and cost before treating this stack as
 
 ## Next steps
 
-1. Complete TASK-0001 through TASK-0005.
-2. Approve the stack and architecture.
-3. Initialize Git and project skeleton.
-4. Begin TASK-0101.
+1. Resolve auth/session provider and database/migration setup.
+2. Add owner-scoped repositories and module services.
+3. Connect Todos and Dashboard as the first persisted vertical slices.
+4. Replace illustrative preview content with user-owned API data.
 
 ## Update rules
 
