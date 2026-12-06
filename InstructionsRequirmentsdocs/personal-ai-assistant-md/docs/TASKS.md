@@ -14,12 +14,12 @@ Statuses: `TODO`, `IN_PROGRESS`, `BLOCKED`, `DONE`.
 
 ## Phase 1 — Project setup
 
-- [ ] TASK-0101 Create frontend and backend project skeletons.
+- [x] TASK-0101 Create initial frontend and backend project skeletons (auth/storage wiring remains open).
 - [ ] TASK-0102 Initialize Git and remote repository.
 - [ ] TASK-0103 Configure frontend linting, type checking, and test runner.
 - [ ] TASK-0104 Configure FastAPI, Pydantic, SQLAlchemy, and Alembic.
 - [ ] TASK-0105 Add environment configuration and `.env.example`.
-- [ ] TASK-0106 Add health-check endpoint and basic application shell.
+- [x] TASK-0106 Add health-check endpoint and basic application shell.
 - [ ] TASK-0107 Document local setup and verify a clean local run.
 
 ## Phase 2 — Authentication and user foundation
